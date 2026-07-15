@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Identity Kit - Samar Balousha</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 20mm 15mm;
+            background-color: #F5F7FA;
+        }
+        
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #1E2A3B;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #F5F7FA;
+        }
+
+        /* Header Style */
+        .header-container {
+            margin: -20mm -15mm 25px -15mm;
+            padding: 35px 20px;
+            background-color: #1E2A3B;
+            text-align: center;
+            border-bottom: 5px solid #E97463;
+        }
+
+        .header-title {
+            color: #FFFFFF;
+            font-size: 22pt;
+            margin: 0 0 8px 0;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .header-subtitle {
+            color: #E6E9ED;
+            font-size: 11pt;
+            margin: 0;
+            opacity: 0.9;
+        }
+
+        /* Section Container */
+        .section-card {
+            background-color: #FFFFFF;
+            border-radius: 8px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border: 1px solid #E6E9ED;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+
+        .section-title {
+            font-size: 14pt;
+            color: #1E2A3B;
+            margin-top: 0;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #F0F2F5;
+            padding-bottom: 8px;
+            font-weight: bold;
+        }
+
+        /* Logo Preview Style */
+        .logo-preview-box {
+            background-color: #FFFFFF;
+            border: 2px dashed #2A43A6;
+            border-radius: 6px;
+            padding: 30px;
+            text-align: center;
+            direction: ltr;
+            margin-bottom: 10px;
+        }
+
+        .logo-text {
+            font-size: 24pt;
+            font-weight: normal;
+        }
+
+        .logo-just {
+            font-family: 'Georgia', serif;
+            font-style: italic;
+            color: #1E2A3B;
+            font-weight: normal;
+        }
+
+        .logo-name {
+            font-family: 'Arial', sans-serif;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #1E2A3B;
+        }
+
+        .logo-name span {
+            color: #E97463;
+        }
+
+        .logo-divider {
+            color: #E97463;
+            margin: 0 10px;
+            font-weight: 300;
+        }
+
+        .logo-sub {
+            font-family: 'Georgia', serif;
+            font-style: italic;
+            color: #2A43A6;
+        }
+
+        /* Color Palette Layout - Using table for Weasyprint compatibility */
+        .palette-table {
+            display: table;
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 12px 0;
+            margin-top: 15px;
+        }
+
+        .palette-cell {
+            display: table-cell;
+            width: 25%;
+            text-align: center;
+            vertical-align: top;
+        }
+
+        .color-block {
+            height: 80px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .color-name {
+            font-size: 10pt;
+            font-weight: bold;
+            margin-bottom: 4px;
+            color: #1E2A3B;
+        }
+
+        .color-hex {
+            font-family: 'Courier New', monospace;
+            font-size: 9.5pt;
+            color: #657786;
+        }
+
+        /* Typography Layout */
+        .typo-table {
+            display: table;
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .typo-row {
+            display: table-row;
+        }
+
+        .typo-cell {
+            display: table-cell;
+            width: 50%;
+            padding: 10px 15px;
+            vertical-align: top;
+        }
+
+        .typo-cell:first-child {
+            border-right: 2px solid #F0F2F5;
+        }
+
+        .font-sample-large {
+            font-size: 20pt;
+            margin-bottom: 8px;
+        }
+
+        .font-label {
+            font-size: 9pt;
+            color: #657786;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Style Note Box */
+        .style-note-box {
+            background-color: #E6E9ED;
+            border-left: 5px solid #2A43A6;
+            border-right: none;
+            padding: 20px;
+            border-radius: 0 6px 6px 0;
+            margin-top: 10px;
+        }
+
+        .style-note-box p {
+            margin: 0;
+            font-size: 11pt;
+            color: #1E2A3B;
+        }
+
+        .style-note-box .english-note {
+            direction: ltr;
+            text-align: left;
+            font-family: 'Courier New', monospace;
+            font-size: 10pt;
+            margin-top: 10px;
+            color: #2A43A6;
+            background: #FFFFFF;
+            padding: 8px 12px;
+            border-radius: 4px;
+            border: 1px solid #D1D5DB;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <div class="header-container">
+        <h1 class="header-title">Identity Kit</h1>
+        <p class="header-subtitle">Backend AI Engineering Project - Week 3</p>
+    </div>
+
+    <!-- Section 1: Logo Concept -->
+    <div class="section-card">
+        <h2 class="section-title">1. Logo & Favicon</h2>
+        <p style="font-size: 10.5pt; margin-top: 0; color: #4A5568;">
+            The logo has been refined to reflect the perfect balance between the human artistic touch (represented by the script font) and the precision of data engineering (represented by the bold, structured sans-serif type).
+        </p>
+        <div class="logo-preview-box">
+            <div class="logo-text">
+                <span class="logo-just">just</span>
+                <span class="logo-name">S A M A<span>R</span></span>
+                <span class="logo-divider">|</span>
+                <span class="logo-sub">diving in data</span>
+            </div>
+        </div>
+        <p style="font-size: 9pt; color: #657786; text-align: center; margin: 5px 0 0 0;">
+            Favicon concept: The letter <strong>S</strong> styled with a coral-colored data node.
+        </p>
+    </div>
+
+    <!-- Section 2: Color Palette -->
+    <div class="section-card">
+        <h2 class="section-title">2. Color Palette</h2>
+        <p style="font-size: 10.5pt; margin-top: 0; color: #4A5568;">
+            A balanced, deliberate color palette combining the depth of AI engineering with the calm of data systems, accented by a lively tone to guide attention without distraction.
+        </p>
+        
+        <div class="palette-table">
+            <!-- Navy Blue -->
+            <div class="palette-cell">
+                <div class="color-block" style="background-color: #1E2A3B;"></div>
+                <div class="color-name">Deep Navy Blue</div>
+                <div class="color-hex">#1E2A3B</div>
+            </div>
+            <!-- Electric Blue -->
+            <div class="palette-cell">
+                <div class="color-block" style="background-color: #2A43A6;"></div>
+                <div class="color-name">Digital/Electric Blue</div>
+                <div class="color-hex">#2A43A6</div>
+            </div>
+            <!-- Coral Red -->
+            <div class="palette-cell">
+                <div class="color-block" style="background-color: #E97463;"></div>
+                <div class="color-name">Vibrant Coral</div>
+                <div class="color-hex">#E97463</div>
+            </div>
+            <!-- Neutral Light -->
+            <div class="palette-cell">
+                <div class="color-block" style="background-color: #F0F2F5; border: 1px solid #D1D5DB;"></div>
+                <div class="color-name">Soft Background</div>
+                <div class="color-hex">#F0F2F5</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 3: Typography -->
+    <div class="section-card">
+        <h2 class="section-title">3. Typography</h2>
+        <div class="typo-table">
+            <div class="typo-row">
+                <!-- Heading Font -->
+                <div class="typo-cell">
+                    <div class="font-label">Heading & Brand Font</div>
+                    <div class="font-sample-large" style="font-family: 'Georgia', serif; font-style: italic; color: #1E2A3B; text-align: left; direction: ltr;">
+                        Georgia / Times New Roman
+                    </div>
+                    <p style="font-size: 9.5pt; margin: 5px 0 0 0; color: #4A5568;">
+                        Used to provide a classic, sophisticated, and professional tone for headers and personal brand assets.
+                    </p>
+                </div>
+                <!-- Body Font -->
+                <div class="typo-cell">
+                    <div class="font-label">Body & Technical Font</div>
+                    <div class="font-sample-large" style="font-family: 'Segoe UI', sans-serif; font-weight: normal; color: #1E2A3B;">
+                        Segoe UI / Arial
+                    </div>
+                    <p style="font-size: 9.5pt; margin: 5px 0 0 0; color: #4A5568;">
+                        A clean, modern sans-serif typeface designed for high legibility in dense text blocks and code interfaces.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 4: Style Note -->
+    <div class="section-card" style="margin-bottom: 0;">
+        <h2 class="section-title">4. Style Note</h2>
+        <p style="font-size: 10.5pt; margin-top: 0; color: #4A5568;">
+            Save and supply this short note to your AI Assistant (e.g., in Claude Project Instructions) to ensure all future system outputs adhere to your visual identity guidelines:
+        </p>
+        
+        <div class="style-note-box">
+            <p style="font-weight: bold; color: #2A43A6; margin-bottom: 5px;">Copy-pasteable Instruction Note:</p>
+            <div class="english-note">
+                Fonts: Georgia (Headings/Brand), Segoe UI (Body). Colors: #1E2A3B, #2A43A6, #E97463, #F0F2F5. A clean, sophisticated data-diving aesthetic that balances deep engineering authority with vibrant analytical curiosity.
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
